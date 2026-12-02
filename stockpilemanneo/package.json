@@ -1,53 +1,46 @@
 {
   "name": "stockpilemanneo",
-  "private": false,
-  "version": "1.5.10",
+  "private": true,
   "type": "module",
-  "license": "AGPL-3.0-or-later",
+  "version": "2.0.0",
   "author": {
-    "name": "Tayra Sakurai",
-    "email": "tayra_sakurai@icloud.com"
+    "email": "b4151069@edu.kit.ac.jp",
+    "name": "Tayra Sakurai"
   },
   "repository": {
-    "type": "GitHub",
-    "directory": "stockpilemanneo",
     "url": "https://github.com/Tayra-Sakurai/StockpileManNeo"
   },
   "scripts": {
-    "dev": "vite",
-    "generate-license": "license-checker-rseidelsohn --json --out ./src/assets/dependencies.json",
-    "build": "npm run generate-license && vite build",
-    "lint": "eslint .",
-    "preview": "vite preview"
+    "build": "react-router build",
+    "dev": "react-router dev",
+    "start": "react-router-serve ./build/server/index.js",
+    "typecheck": "react-router typegen && tsc"
   },
   "dependencies": {
     "@emotion/react": "^11.14.0",
     "@emotion/styled": "^11.14.1",
-    "@eslint/js": "^10.0.1",
-    "@google/genai": "^2.22.0",
-    "@mui/icons-material": "^9.4.0",
-    "@mui/material": "^9.4.0",
-    "@supabase/supabase-js": "^2.116.0",
-    "html5-qrcode": "^2.3.8",
-    "react": "^19.3.0",
-    "react-dom": "^19.3.0",
-    "react-hook-form": "^7.88.0",
-    "react-hook-form-mui": "^9.0.1",
+    "@google/genai": "^3.6.1",
+    "@mui/icons-material": "^9.6.0",
+    "@mui/material": "^9.6.0",
+    "@react-router/node": "^8.5.3",
+    "@react-router/serve": "^8.5.3",
+    "@supabase/ssr": "^0.12.7",
+    "@supabase/supabase-js": "^2.120.0",
+    "isbot": "^5.1.36",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
     "react-markdown": "^10.1.0",
-    "react-router": "^8.3.1",
+    "react-router": "^8.5.3",
     "remark-gfm": "^4.0.1"
   },
   "devDependencies": {
-    "@types/node": "^26.5.1",
+    "@react-router/dev": "^8.5.3",
+    "@tailwindcss/vite": "^4.2.2",
+    "@types/node": "^22",
     "@types/react": "^19.3.0",
     "@types/react-dom": "^19.3.0",
-    "@vitejs/plugin-react": "^6.1.1",
-    "babel-plugin-react-compiler": "^1.0.0",
-    "eslint": "^10.10.0",
-    "eslint-plugin-react-hooks": "^7.1.1",
-    "eslint-plugin-react-refresh": "^0.5.7",
-    "globals": "^17.12.0",
-    "license-checker-rseidelsohn": "^5.0.1",
-    "vite": "^8.3.0"
+    "tailwindcss": "^4.2.2",
+    "typescript": "^5.9.3",
+    "vite": "^8.0.3"
   }
 }
