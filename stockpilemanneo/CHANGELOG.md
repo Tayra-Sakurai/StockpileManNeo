@@ -99,3 +99,11 @@ Added a sorter on the small categories table.
 ## Version 1.5.9
 
 Dependency updates.
+
+## Version 1.5.10
+
+Dependency updates.
+
+## Version 1.5.11
+
+Security patch.
