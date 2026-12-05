@@ -1,13 +1,13 @@
+import Dashboard from "~/dashboard/dashboard";
 import type { Route } from "./+types/home";
-import { Welcome } from "../welcome/welcome";
 
 export function meta({}: Route.MetaArgs) {
   return [
-    { title: "New React Router App" },
-    { name: "description", content: "Welcome to React Router!" },
+    { title: "Welcome to StockpileMan neo." },
+    { name: "description", content: "The top page of StockpileMan neo." },
   ];
 }
 
 export default function Home() {
-  return <Welcome />;
+  return <Dashboard />;
 }
