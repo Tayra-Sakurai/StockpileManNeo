@@ -3,7 +3,6 @@
   "compilerOptions": {
     "module": "nodenext",
     "moduleResolution": "nodenext",
-    "allowImportingTsExtensions": true,
     "maxNodeModuleJsDepth": 2
   }
 }
