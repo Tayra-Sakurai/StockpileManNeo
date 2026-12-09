@@ -1,6 +1,6 @@
 {
   "name": "stockpilemanneo",
-  "private": true,
+  "private": false,
   "type": "module",
   "version": "2.0.0",
   "author": {
@@ -19,14 +19,14 @@
   "dependencies": {
     "@emotion/react": "^11.14.0",
     "@emotion/styled": "^11.14.1",
-    "@google/genai": "^3.6.1",
+    "@google/genai": "^3.8.0",
     "@mui/icons-material": "^9.6.0",
     "@mui/material": "^9.6.0",
     "@react-router/node": "^8.5.3",
     "@react-router/serve": "^8.5.3",
     "@supabase/ssr": "^0.12.7",
     "@supabase/supabase-js": "^2.120.0",
-    "isbot": "^5.1.36",
+    "isbot": "^5.2.5",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
     "react-markdown": "^10.1.0",
@@ -35,12 +35,12 @@
   },
   "devDependencies": {
     "@react-router/dev": "^8.5.3",
-    "@tailwindcss/vite": "^4.2.2",
-    "@types/node": "^22",
-    "@types/react": "^19.3.0",
+    "@tailwindcss/vite": "^4.3.5",
+    "@types/node": "^22.20.7",
+    "@types/react": "^19.3.3",
     "@types/react-dom": "^19.3.0",
     "tailwindcss": "^4.2.2",
     "typescript": "^5.9.3",
-    "vite": "^8.0.3"
+    "vite": "^8.4.2"
   }
 }
